@@ -1,5 +1,6 @@
 ---
 title: "Play"
+pinned: /interests/minecrafthogwarts
 description: "Personal projects and long-running hobbies."
 ---
 

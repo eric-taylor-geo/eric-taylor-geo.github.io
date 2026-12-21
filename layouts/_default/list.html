@@ -2,6 +2,13 @@
 <header class="page-header"><h1>{{ .Title }}</h1></header>
 {{ with .Content }}<div class="post-content section-intro">{{ . }}</div>{{ end }}
 {{ $pages := where (union .RegularPages .Sections) "Title" "ne" "" }}
+{{ $pinURL := "" }}
+{{ with .Params.pinned }}
+  {{ with site.GetPage . }}
+    {{ $pinURL = .RelPermalink }}
+    {{ $pages = union (slice .) $pages }}
+  {{ end }}
+{{ end }}
 {{ $paginator := .Paginate $pages }}
 <div class="entries">
 {{ range $paginator.Pages }}
@@ -12,7 +19,14 @@
   </a>
   {{ end }}
   <div class="entry-copy">
-    {{ if not .Date.IsZero }}<time class="entry-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format "January 2006" }}</time>{{ end }}
+    <div class="entry-meta">
+      {{ if eq .RelPermalink $pinURL }}
+      <svg class="entry-pin" role="img" aria-label="Pinned" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+        <path d="m15 3 6 6-2 2-1-1-5 6v4l-9-9h4l6-5-1-1zM8.5 15.5 3 21"/>
+      </svg>
+      {{ end }}
+      {{ if not .Date.IsZero }}<time class="entry-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format "January 2006" }}</time>{{ end }}
+    </div>
     <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
     {{ if not (.Param "hideSummary") }}<p>{{ .Params.summary | default .Description | default (.Summary | plainify | htmlUnescape) }}</p>{{ end }}
   </div>
