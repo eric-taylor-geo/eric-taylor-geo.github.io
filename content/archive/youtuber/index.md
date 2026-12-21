@@ -1,6 +1,6 @@
 ---
 title: "Being a Minecraft YouTuber Was My Best Life Decision"
-# date: 2025-04-10
+date: 2025-08-10
 # tags: ["Minecraft"]
 author: "Eric Taylor"
 description: "It set me up for life - seriously."
@@ -9,7 +9,7 @@ cover:
     image: "images/episode1.png"
     alt: "Episode 1"
     relative: true
-showToc: true
+# showToc: true
 disableAnchoredHeadings: false
 
 ---
@@ -88,7 +88,7 @@ I think this philosophy is best captured by my microphone setup. I had bought my
 
 <p align="center"><i>Me and my setup against the world</i></p>
 
-Second lockdown hit over Winter 2020-21. In January alone I went from 7,000 to 12,000 subscribers and earnt over £1,500 — a huge amount of money for a 16-year-old stuck at home. For the first time, I was financially independent. I didn’t need to ask my parents for anything.
+Second lockdown hit over Winter 2020-21. In January alone I went from 7,000 to 12,000 subscribers and earnt over £1,500 — a huge amount of money for a 16-year-old stuck at home.
 
 I didn’t go crazy with it. I saved a good portion and spent the rest on things I actually valued — often small things, like buying coffee for friends or gifting them Discord Nitro (this was elite given we spent our lives on the app). It made me realise that I enjoyed using money to treat other people more than spending it on myself. 
 
@@ -108,15 +108,9 @@ Up to this point, this might sound like a story about YouTube glory — views, s
 
 But looking back, that's not really the interesting part.
 
-The most valuable thing YouTube gave me wasn't any of those surface-level metrics. It was the set of skills I built, almost accidentally, by making videos for years.
-
-And those have turned out to be far more important than the channel itself.
+The most valuable thing YouTube gave me was the set of skills I built almost accidentally, through years of making things over and over again.
 
 ## What YouTube actually gave me
-
-In hindsight, the most valuable thing YouTube gave me wasn't the money, or even the audience.
-
-It was skills. Not in a formal, structured way, but through years of just making things, over and over again. 
 
 Without realising it, I was training myself across a surprisingly wide range of skills. This is something I've struggled to communicate in my various (failed) job applications. Not because it isn't true, but because it doesn't fit neatly on a CV. "Minecraft YouTuber" doesn't exactly scream "transferable skills" even if in reality, it probably should[^5].
 
@@ -156,15 +150,15 @@ And I’m convinced that learning to think aloud, and explain ideas clearly and 
 
 The biggest place this shows up in my 'real life' is in my research. When faced with a difficult problem, my instinct isn’t to get stuck. Instead, it’s to zoom out, test, and refine.
 
-I hit a bit of a crisis during my dissertation — my results weren't very promising. Yes, “no result” is still a result, but I wanted something I could actually be proud of.
+I hit a bit of a crisis during my dissertation — my results weren’t very promising. Yes, “no result” is still a result, but I wanted something I could actually be proud of.
 
 So I zoomed out. I challenged the assumptions in the papers I’d been following and started rethinking the approach entirely.
 
 I was a bit scared — I was taking a risk, proposing new ideas with very little supervisor input. What if this flopped?
 
-But that’s exactly the kind of thinking that had worked for me before. Cambridge rewards that kind of approach — pushing beyond what’s already been done.
+But I’d been here before. When something wasn’t working, my instinct was to step back, work out why, try something different, and iterate.
 
-And this time, it paid off.
+This time, it paid off.
 
 Research is iterative. It’s just retold as a clean, linear story at the end.
 
