@@ -72,6 +72,8 @@ body.earth { background: var(--theme) !important; color: var(--content); font-fa
 .entry p { font-size: 16px; line-height: 1.65; color: var(--secondary); margin: 0; }
 .entry .entry-authors { font-size: 14px; color: var(--primary); margin: 0 0 8px; }
 .entry-date { color: var(--secondary); font: 10px/1.7 var(--mono); }
+.entry-meta { display: flex; align-items: center; gap: 6px; }
+.entry-pin { color: var(--darkcolor); }
 .entry-image { grid-column: 2; grid-row: 1; align-self: center; }
 .entry-cover { margin: 0; }
 .entry-cover img { width: 148px; height: 104px; object-fit: cover; border-radius: 2px; }
