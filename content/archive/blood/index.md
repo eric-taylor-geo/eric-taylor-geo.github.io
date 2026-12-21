@@ -18,6 +18,10 @@ disableAnchoredHeadings: false
   <img src="images/cover.png" alt="Blood donation cover" style="display: inline-block; width:100%; height: auto; border-radius: 12px;">
 </figure>
 
+I have a little blue diamond on the homepage of this website telling you that I donate money to charity.
+
+I spent a long time deciding whether to put it there.
+
 I donate blood as frequently as possible.
 
 You should too, if you can.
